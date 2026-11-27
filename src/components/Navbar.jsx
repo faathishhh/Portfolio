@@ -27,9 +27,6 @@ const Navbar = () => {
     { name: 'Contact', href: '#contact' }
   ];
 
-  const hireMeMailto =
-    `mailto:${personalInfo.emails.primary}?subject=Hiring Inquiry - Portfolio&body=Hello Fathima Sakira,%0D%0A%0D%0AI came across your portfolio and would like to discuss a potential opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,`;
-
   return (
     <nav
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${isOpen
@@ -70,10 +67,10 @@ const Navbar = () => {
 
         </div>
 
-        {/* Hire Me Button */}
+        {/* Desktop Hire Me Button */}
         <div className="hidden md:block">
           <a
-            href={hireMeMailto}
+            href="#contact"
             className="px-6 py-2.5 rounded-full bg-white/10 border border-white/20 text-white font-semibold hover:bg-white hover:text-[#ff2a2a] hover:shadow-[0_0_15px_rgba(255,255,255,0.2)] transition-all duration-300 backdrop-blur-md"
           >
             Hire Me
@@ -137,9 +134,10 @@ const Navbar = () => {
             </a>
           ))}
 
+          {/* Mobile Hire Me Button */}
           <div className="pt-4 pb-2">
             <a
-              href={hireMeMailto}
+              href="#contact"
               onClick={() => setIsOpen(false)}
               className="inline-block px-6 py-3 rounded-full bg-white text-[#ff2a2a] font-black hover:bg-black hover:text-white transition-colors w-full text-center shadow-lg"
             >

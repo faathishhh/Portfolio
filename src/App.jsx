@@ -19,7 +19,7 @@ function App() {
     <>
       <Preloader />
       <Navbar />
-      <Hero />
+      <Hero/>
       <About />
       <TechnicalSkills />
       <Services />

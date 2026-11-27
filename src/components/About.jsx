@@ -1,5 +1,5 @@
 import React from 'react';
-import stackImage from '../assets/about/Sakira-avatar.png';
+import stackImage from '../assets/about/sakira-avatar.png';
 import { aboutContent } from '../data/portfolioData';
 
 // Tech stack SVG icons rendered inline for crisp rendering

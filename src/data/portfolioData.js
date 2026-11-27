@@ -27,7 +27,7 @@ export const personalInfo = {
 export const socialLinks = {
   github: "https://github.com/faathishhh",
   linkedin: "https://linkedin.com/in/fathima-shakira-24b45b2b3",
-  instagram: "faathishhh"
+  instagram: "https://www.instagram.com/faathishhh/",
 };
 
 
@@ -53,7 +53,7 @@ export const heroContent = {
 
   ctaResume: {
     text: "Download Resume",
-    href: "/Sakira_Resume.pdf"
+    href: "/Sakira_Resume.pdf",
   }
 };
 
