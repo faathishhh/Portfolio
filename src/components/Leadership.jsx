@@ -1,5 +1,5 @@
-
 import React from 'react';
+import { ExternalLink } from 'lucide-react';
 import { leadershipList } from '../data/portfolioData';
 
 const LeadershipItem = ({ item, index }) => {
@@ -14,31 +14,50 @@ const LeadershipItem = ({ item, index }) => {
       {/* Card Content Side */}
       <div
         data-aos={isEven ? "fade-right" : "fade-left"}
-        className={`w-full md:w-[45%] pl-12 md:pl-0 ${
-          isEven ? 'md:text-right md:order-1' : 'md:text-left md:order-2'
-        }`}
+        className={`w-full md:w-[45%] pl-12 md:pl-0 ${isEven ? 'md:text-right md:order-1' : 'md:text-left md:order-2'
+          }`}
       >
         <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-red-500/30 hover:shadow-[0_15px_35px_rgba(255,42,42,0.1)] transition-all duration-500">
 
-          <div className={`flex flex-wrap gap-2 items-center mb-3 ${
-            isEven ? 'md:justify-end' : 'md:justify-start'
-          }`}>
+          {/* Badge */}
+          <div className={`flex flex-wrap gap-2 items-center mb-3 ${isEven ? 'md:justify-end' : 'md:justify-start'
+            }`}>
             <span className="bg-[#ff2a2a]/20 text-[#ff2a2a] text-[10px] font-black tracking-widest uppercase py-1 px-3 rounded-full border border-[#ff2a2a]/30">
               {item.badge}
             </span>
           </div>
 
+          {/* Title */}
           <h3 className="text-white text-xl font-black mb-1 tracking-tight group-hover:text-[#ff2a2a] transition-colors">
             {item.title}
           </h3>
 
+          {/* Role */}
           <p className="text-red-400 text-xs font-bold font-mono tracking-wider uppercase mb-4">
             {item.role}
           </p>
 
+          {/* Description */}
           <p className="text-white/60 text-sm leading-relaxed font-medium">
             {item.description}
           </p>
+
+          {/* Achievement Link */}
+          {item.link && (
+            <div className={`mt-5 flex ${isEven ? 'md:justify-end' : 'md:justify-start'
+              }`}>
+              <a
+                href={item.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#ff2a2a]/10 hover:bg-[#ff2a2a] border border-[#ff2a2a]/40 text-red-400 hover:text-white px-4 py-2 rounded-lg text-xs font-bold transition-all duration-300"
+              >
+                View Achievement
+                <ExternalLink size={14} />
+              </a>
+            </div>
+          )}
+
         </div>
       </div>
 

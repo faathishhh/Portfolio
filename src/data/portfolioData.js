@@ -200,6 +200,14 @@ export const contentCreation = {
 
 export const leadershipList = [
   {
+    title: "Best Performer Award",
+    description:
+      "Recognized as the Best Performer in the Volunteer Community Speech Training program organized by Kotech & Qismat. This experience strengthened my public speaking, communication and presentation skills.",
+    role: "Kotech & Qismat | 2025",
+    badge: "Award",
+    link: "https://lnkd.in/p/ge2ffuuP"
+  },
+  {
     title: "BCA Class Topper",
     description:
       "Achieved class topper recognition during my Bachelor of Computer Applications studies.",
@@ -214,7 +222,6 @@ export const leadershipList = [
     badge: "Project"
   }
 ];
-
 
 // ==========================================
 // TRAINING & LEARNING
