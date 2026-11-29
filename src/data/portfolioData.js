@@ -357,7 +357,10 @@ export const projects = [
       "CSS",
       "Framer Motion"
     ],
-    links: {},
+    links: {
+      github:
+        "https://github.com/faathishhh/Apple-Web-Clone"
+    },
     isFlagship: false
   },
   {
@@ -372,7 +375,10 @@ export const projects = [
       "CSS",
       "JavaScript"
     ],
-    links: {},
+    links: {
+      github:
+        "https://github.com/faathishhh/Netflix-clone"
+    },
     isFlagship: false
   },
   {
@@ -389,7 +395,11 @@ export const projects = [
       "MySQL",
       "AI"
     ],
-    links: {},
+    links: {
+      github:
+       [ "https://github.com/faathishhh/AIEXAM-app",
+        "https://github.com/faathishhh/AIEXAM-web"]
+    },
     isFlagship: false
   },
   {
@@ -405,7 +415,10 @@ export const projects = [
       "Express.js",
       "MongoDB"
     ],
-    links: {},
+    links: {
+      github:
+        "https://github.com/faathishhh/careerpilot"
+    },
     isFlagship: false
   }
 ];
